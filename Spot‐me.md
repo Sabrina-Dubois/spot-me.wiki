@@ -40,3 +40,10 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 | Image         | Texte   | 60                 | Non         | dhgf-qsjbjqkfvk-fjqdbqd.jpg |
 | **Latitude**  | Décimal | 9,6 -> not sure    | Oui         | 48.8622725                  |
 | **Longitude** | Texte   | 9,6 -> not sure    | Oui         | 2.287592                    |
+
+
+### Modèle Conceptuel des Données (MCD)
+![mcd](https://github.com/Sabrina-Dubois/spot-me/assets/153926122/90638d09-6eb1-41db-b2b5-2f89f5644389)
+
+### Modèle Logique des Données (MLD)
+![mld-r](https://github.com/Sabrina-Dubois/spot-me/assets/153926122/60e80cf6-485c-4ab0-9521-0fa2ac54ac97)
