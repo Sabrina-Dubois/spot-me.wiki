@@ -46,7 +46,7 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 ![mcd](https://github.com/Sabrina-Dubois/spot-me/assets/153926122/90638d09-6eb1-41db-b2b5-2f89f5644389)
 
 ### Modèle Logique des Données (MLD)
-![mld-r](https://github.com/Sabrina-Dubois/spot-me/assets/153926122/60e80cf6-485c-4ab0-9521-0fa2ac54ac97)
+![mld_r](https://github.com/Sabrina-Dubois/spot-me/assets/153926122/4c4fc0fe-7ac3-4e61-863b-622cd5e28709)
 
 ### Modèle Physique des Données (MPD)
 
@@ -57,6 +57,6 @@ CREATE TABLE t_spots(
    spot_lng DECIMAL(9,6),
    spot_desc VARCHAR(2000),
    spot_img VARCHAR(60),
-   PRIMARY KEY(spot_name, spot_lat, spot_lng)
+   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
 );
 ```
