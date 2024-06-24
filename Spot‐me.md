@@ -1,6 +1,6 @@
 Le chef d'oeuvre n'est pas un concours de start-up, ce n'est pas une innovation , ni un produit fini ni un MVP mais plutôt un **_PROTOTYPE_** !!!!!
 
-# Projet "Spot me"
+# Projet "Spot-me"
 
 Le projet **"Spot me"** permet de géolocaliser des évènements, des bons plans, des bonnes tables pour les partager avec une communauté.
 L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable.
