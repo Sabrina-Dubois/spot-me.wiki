@@ -6,7 +6,7 @@ Le projet **"Spot me"** permet de géolocaliser des évènements, des bons plans
 L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable.
 Cependant l'application sera utilisable avec un ordinateur de bureau.
 
-## Principales fonctionnalités : 
+## Principales fonctionnalités 
 - Créer un compte (visiteur -> utilisateur non enregistré)
 - S'authentifier (Anonyme -> utilisateur enregistré)
 - Modifier son mot de passe (Spoteur -> enregistré)
@@ -18,13 +18,25 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 - Ajouter des spots en favoris (Spoteur -> enregistré)
 - Retrouver ses spots favoris (Spoteur -> enregistré)
 
-## Acteurs du projet (rôles) : 
+## Acteurs du projet (rôles) 
 - Visiteur -> utilisateur non enregistré : un futur utilisateur qui n'a pas encore créer de compte
 - Anonyme -> utilisateur enregistré : un utilisateur qui a créer son compte mais qui n'est pas authentifier
 - Spoteur -> enregistré : un utilisateur qui est authentifié et qui partage ses spots
 
-## Divers : 
+## Divers 
 -  Persona : utilisateur idéal avec son identité, culture, objectifs et ses frustrations ( en quoi cette application va l'aider à mieux vivre)
 - Benchmark, SWOT, MOSCOW
 - Gestion de projet
 - A partir du moment où des fonctionnalités sont détaillées on peut faire le maquettage, charte graphique( couleurs, iconographie, polices)
+
+## Conception et modélisation de la base de données 
+
+### Dictionnaire des données
+#### Entité : spot
+| Attribut      | Type    | Longueur/Précision | Obligatoire | Exemple                     |
+|:-------------:|:-------:|:------------------:|:-----------:|:---------------------------:|
+| **Nom**       | Texte   | 200                | Oui         | Bowling des Dunes           |
+| Description   | Texte   | 2000               | Non         | Un super Bowling en famille |
+| Image         | Texte   | 60                 | Non         | dhgf-qsjbjqkfvk-fjqdbqd.jpg |
+| **Latitude**  | Décimal | 9,6 -> not sure    | Oui         | 48.8622725                  |
+| **Longitude** | Texte   | 9,6 -> not sure    | Oui         | 2.287592                    |
