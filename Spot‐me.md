@@ -47,3 +47,16 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 
 ### Modèle Logique des Données (MLD)
 ![mld-r](https://github.com/Sabrina-Dubois/spot-me/assets/153926122/60e80cf6-485c-4ab0-9521-0fa2ac54ac97)
+
+### Modèle Physique des Données (MPD)
+
+```
+CREATE TABLE t_spots(
+   spot_name VARCHAR(200),
+   spot_lat VARCHAR(50),
+   spot_lng VARCHAR(50),
+   spot_desc VARCHAR(2000),
+   spot_img VARCHAR(50),
+   PRIMARY KEY(spot_name, spot_lat, spot_lng)
+);
+```
