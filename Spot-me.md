@@ -1,0 +1,30 @@
+Le chef d'oeuvre n'est pas un concours de start-up, ce n'est pas une innovation , ni un produit fini ni un MVP mais plutôt un **_PROTOTYPE_** !!!!!
+
+# Projet "Spot me"
+
+Le projet **"Spot me"** permet de géolocaliser des évènements, des bons plans, des bonnes tables pour les partager avec une communauté.
+L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable.
+Cependant l'application sera utilisable avec un ordinateur de bureau.
+
+## Principales fonctionnalités : 
+- Créer un compte (visiteur -> utilisateur non enregistré)
+- S'authentifier (Anonyme -> utilisateur enregistré)
+- Modifier son mot de passe (Spoteur -> enregistré)
+- Ajouter des spots (Spoteur -> enregistré)
+- Modifier des spots (Spoteur -> enregistré)
+- Supprimer des spots (Spoteur -> enregistré)
+- Consulter ses propres spots (Spoteur -> enregistré)
+- Accéder aux spots des autres utilisateurs (tout le monde)
+- Ajouter des spots en favoris (Spoteur -> enregistré)
+- Retrouver ses spots favoris (Spoteur -> enregistré)
+
+## Acteurs du projet (rôles) : 
+- Visiteur -> utilisateur non enregistré : un futur utilisateur qui n'a pas encore créer de compte
+- Anonyme -> utilisateur enregistré : un utilisateur qui a créer son compte mais qui n'est pas authentifier
+- Spoteur -> enregistré : un utilisateur qui est authentifié et qui partage ses spots
+
+## Divers : 
+-  Persona : utilisateur idéal avec son identité, culture, objectifs et ses frustrations ( en quoi cette application va l'aider à mieux vivre)
+- Benchmark, SWOT, MOSCOW
+- Gestion de projet
+- A partir du moment où des fonctionnalités sont détaillées on peut faire le maquettage, charte graphique( couleurs, iconographie, polices)
