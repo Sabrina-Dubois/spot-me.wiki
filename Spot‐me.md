@@ -79,6 +79,8 @@ CREATE TABLE t_spots(
 
 ```sql
 DROP TABLE IF EXISTS t_spots;
+DROP TABLE IF EXISTS t_categories;
+
 
 CREATE TABLE t_categories(
    id_category INT GENERATED ALWAYS AS IDENTITY, -- SMALL/BIG
