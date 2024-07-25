@@ -44,21 +44,34 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 
 ### Modèle Conceptuel des Données (MCD)
 ![mcd](https://github.com/Sabrina-Dubois/spot-me/assets/153926122/90638d09-6eb1-41db-b2b5-2f89f5644389)
+<img width="827" alt="Capture d’écran 2024-07-25 à 14 22 30" src="https://github.com/user-attachments/assets/f7f85d89-1c20-4c60-b08a-c978c8fd0736">
+
+
 
 ### Modèle Logique des Données (MLD)
 ![mld_r](https://github.com/Sabrina-Dubois/spot-me/assets/153926122/4c4fc0fe-7ac3-4e61-863b-622cd5e28709)
+<img width="806" alt="Capture d’écran 2024-07-25 à 14 22 45" src="https://github.com/user-attachments/assets/3532a16a-6e1b-4290-89ee-59b9d3221d43">
 
 ### Modèle Physique des Données (MPD)
 
 ```sql
+
+CREATE TABLE t_categories(
+   category_name VARCHAR(100),
+   CONSTRAINT t_categories_pkey PRIMARY KEY(category_name)
+);
+
 CREATE TABLE t_spots(
    spot_name VARCHAR(200),
    spot_lat DECIMAL(9,6),
    spot_lng DECIMAL(9,6),
    spot_desc VARCHAR(2000),
    spot_img VARCHAR(41),
-   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
+   category_name VARCHAR(100),
+   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng),
+   CONSTRAINT t_spots_categories_fkey FOREIGN KEY(category_name) REFERENCES t_categories(category_name)
 );
+
 ```
 ## Implémentation de la base de données
 
@@ -67,6 +80,13 @@ CREATE TABLE t_spots(
 ```sql
 DROP TABLE IF EXISTS t_spots;
 
+CREATE TABLE t_categories(
+   id_category INT GENERATED ALWAYS AS IDENTITY, -- SMALL/BIG
+   category_name VARCHAR(100) NOT NULL,
+   CONSTRAINT t_id_categories_pkey PRIMARY KEY(id_category),
+   CONSTRAINT t_categories_ukey UNIQUE(category_name) 
+);
+
 CREATE TABLE t_spots(
    id_spot INT GENERATED ALWAYS AS IDENTITY, -- SMALL/BIG
    spot_name VARCHAR(200),
@@ -74,8 +94,13 @@ CREATE TABLE t_spots(
    spot_lng DECIMAL(9,6),
    spot_desc VARCHAR(2000),
    spot_img VARCHAR(41),
+   spot_category_id INT,
    CONSTRAINT t_id_spots_pkey PRIMARY KEY(id_spot),
-   CONSTRAINT t_spots_ukey UNIQUE(spot_name, spot_lat, spot_lng)
+   CONSTRAINT t_spots_ukey UNIQUE(spot_name, spot_lat, spot_lng),
+   CONSTRAINT t_spots_categories_fkey 
+       FOREIGN KEY(spot_category_id) 
+       REFERENCES t_categories(id_category)
+   
 );
 ```
 
